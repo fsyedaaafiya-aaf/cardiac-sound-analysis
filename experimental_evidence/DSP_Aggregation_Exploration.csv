@@ -1,0 +1,18 @@
+rule,agg,threshold,trainBalanced,valBalanced,valSens,valSpec,TP,TN,FP,FN
+Envelope only,max,1.382,78.51,79.34,74.07,84.62,20,88,16,7
+Envelope only,top2,1.3279,79.47,82.23,74.07,90.38,20,94,10,7
+Envelope only,mean,1.2467,82.32,85.59,74.07,97.12,20,101,3,7
+Envelope only,top3,1.2758,81.7,84.15,74.07,94.23,20,98,6,7
+Envelope + RMS,max,0.9871,78.18,78.04,66.67,89.42,18,93,11,9
+Envelope + RMS,top2,0.7671,78.41,80.38,70.37,90.38,19,94,10,8
+Envelope + RMS,mean,0.5957,79.42,82.78,70.37,95.19,19,99,5,8
+Envelope + RMS,top3,0.6015,79.8,82.23,74.07,90.38,20,94,10,7
+Envelope + band,max,0.9408,79.36,78.53,66.67,90.38,18,94,10,9
+Envelope + band,top2,0.6812,80.48,78.04,66.67,89.42,18,93,11,9
+Envelope + band,mean,0.5343,82.94,80.93,66.67,95.19,18,99,5,9
+Envelope + band,top3,0.5149,82.49,79.49,66.67,92.31,18,96,8,9
+Four DSP features,max,0.6367,80.52,76.53,70.37,82.69,19,86,18,8
+Four DSP features,top2,0.6152,81.31,82.78,70.37,95.19,19,99,5,8
+Four DSP features,mean,0.3457,82.99,84.15,74.07,94.23,20,98,6,7
+Four DSP features,top3,0.4215,82.99,80.86,70.37,91.35,19,95,9,8
+Original envelope,max,1.3293,,77.9,74.07,81.73,20,85,19,7

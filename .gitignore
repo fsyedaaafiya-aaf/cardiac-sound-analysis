@@ -1,0 +1,29 @@
+# Local research data and MATLAB generated outputs
+/data/
+/training_data/
+/results/
+/shared/recording_manifest_with_splits.csv
+*.wav
+*.tsv
+*.mat
+*.asv
+*.m~
+*.fig
+*.zip
+__pycache__/
+# Generated record-level tables and other CSVs; only supplied aggregate evidence is tracked
+*.csv
+!experimental_evidence/
+!experimental_evidence/DSP_Aggregation_Exploration.csv
+!experimental_evidence/DSP_Validation_Patient_Comparison.csv
+!experimental_evidence/DSP_Validation_Recording_Comparison.csv
+!experimental_evidence/Filter_Summary_Train_Only.csv
+!experimental_evidence/Mean_Envelope_Validation_Summary.csv
+!experimental_evidence/Patient_Aggregation_Validation.csv
+!experimental_evidence/Time_By_Location_Train.csv
+!experimental_evidence/Time_Comparison_Train.csv
+!experimental_evidence/Train_Sensitivity_Comparison.csv
+!experimental_evidence/Validation_By_Recording_Count.csv
+!experimental_evidence/Validation_Frozen_Rule_Comparison.csv
+!experimental_evidence/Validation_Missed_By_Location_Coverage.csv
+!experimental_evidence/reported_test_metrics.csv
